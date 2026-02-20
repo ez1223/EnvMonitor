@@ -1,0 +1,5 @@
+{
+  "name": "EnvMonitor Dashboard",
+  "description": "A professional environmental monitoring dashboard visualizing real-time temperature and humidity data from ThingSpeak with historical trends, alerts, and analytics.",
+  "requestFramePermissions": []
+}
